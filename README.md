@@ -46,6 +46,6 @@ Install:
 
 ## Demo
 
-<img width="1000" alt="IMG_20260527_204253" src="https://github.com/user-attachments/assets/a8cc5d6c-ee4f-4167-b347-3c0fc4115a98" />
+<img width="500" alt="IMG_20260527_204253" src="https://github.com/user-attachments/assets/a8cc5d6c-ee4f-4167-b347-3c0fc4115a98" />
 
 
